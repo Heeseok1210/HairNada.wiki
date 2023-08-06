@@ -1,8 +1,11 @@
 # HairNada ✂️
-## 내가 맡은 서비스 💁‍♂️
+## 맡은 서비스 💁‍♂️
 
-- 헤어 스타일 및 케어를 위한 헤어 종합 플랫폼
-- 헤어 스타일 테스트를 통해 맟춤형 헤어 스타일 추천
-- 헤어 관리 전문점 제공
-- 헤어 관리 제품 구매
-- 서로 추천해주고 소통할 수 있는 커뮤니티 공간
+- 헤어 스타일 - <a href="" >상세보기</a>
+![localhost_10000_hair_hairStyleList_page=4](https://github.com/Heeseok1210/HairNada/assets/126428471/e9b1e9bd-bc9a-4eda-a9bb-b5e753eaeda5)
+
+- 제품 - <a href="" >상세보기 </a>
+![localhost_10000_store_productList](https://github.com/Heeseok1210/HairNada/assets/126428471/45fd4386-1ac1-4a37-bd52-ac42bdfe6f85)
+
+- 커뮤니티 - <a href="" >상세보기 </a>
+![localhost_10000_board_communityList](https://github.com/Heeseok1210/HairNada/assets/126428471/b98a855d-5490-4bd9-8d7d-d723d49b6222)
